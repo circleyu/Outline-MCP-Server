@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "outline": {
+      "command": "/absolute/path/to/outline-mcp-server",
+      "env": {
+        "OUTLINE_BASE_URL": "https://app.getoutline.com",
+        "OUTLINE_API_KEY": "your-api-token-here",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}
